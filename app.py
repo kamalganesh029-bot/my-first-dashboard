@@ -19,7 +19,7 @@ st.write("Marks:", marks)
 if marks >= 40:
   st.write("Pass")
 elif marks <= 0:
-  st.write("Inavlid Marks!")
+  st.write("Invalid Marks!")
 else:
   st.write("Fail")
 
