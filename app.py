@@ -16,7 +16,8 @@ st.write("Mother's Name:", m_name)
 
 st.write("Marks:", marks)
 if name == 0:
-  st.break()
+  break
+  
 
 if marks >= 40:
   st.write("Pass")
