@@ -15,8 +15,11 @@ st.write("Father's Name:", f_name)
 st.write("Mother's Name:", m_name)         
 
 st.write("Marks:", marks)
-if name == 0:
+if name != 0:
+  continue
+else:
   break
+  
   
 
 if marks >= 40:
