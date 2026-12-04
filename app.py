@@ -14,5 +14,5 @@ if marks >= 40:
 else:
   st.write("Fail")
 
-st.write("Thank You!)
+st.write("Thank You!")
   
