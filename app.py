@@ -4,7 +4,7 @@ st.title("Ganesh's First Dashboard")
 
 name = st.text_input("Enter Student Name")
 
-marks = st.number_input("Enter Marks")
+marks = st.number_input("Enter Marks", min_value=0, max_value=100)
 
 st.write("Student Name:", name)
 st.write("Marks:", marks)
